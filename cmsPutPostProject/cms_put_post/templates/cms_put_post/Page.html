@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de URLs Acortadas</title>
+    {% load static %}
+    <link rel="icon" href="{% static 'favicon.png' %}" type="image/png">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+     <h1>Bienvenido al servidor</h1>
+        <h2>Formulario para añadir un nuevo contenido</h2>
+        <form method="post">
+            {% csrf_token %}
+            <label for="contenido">Contenido:</label>
+            <input type="text" id="contenido" name="contenido" required>
+            <br>
+            <input type="submit" value="Add">
+        </form>
+     <br>
+     <br>
+    {{body}}
+</body>
+</html>
