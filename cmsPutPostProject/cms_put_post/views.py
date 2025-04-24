@@ -1,9 +1,6 @@
-from sys import exception
-
 from django.http import HttpResponse, Http404
 from django.shortcuts import render
 from django.template import loader
-from django.views.decorators.csrf import csrf_exempt
 from .models import Contenido
 
 
